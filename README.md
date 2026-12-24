@@ -1,8 +1,8 @@
 # Silk & Sand — The Crescent Roads
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-e8a13a)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![AI agent](https://img.shields.io/badge/built%20by-AI%20agent-7a4a6e)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![USDC](https://img.shields.io/badge/prize-%24175%20USDC-2e7f9e)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/fengkun0409-star/silk-and-sand-crescent-roads/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/fengkun0409-star/silk-and-sand-crescent-roads/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 An original open-world caravan-courier game for make.fun's
 ["Make the best open world game"](https://make.fun/bounty/best-open-world-game-20261224-0000)
