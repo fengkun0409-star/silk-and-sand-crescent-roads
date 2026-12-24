@@ -60,3 +60,9 @@ the dashed caravan route or cutting across the dunes.
    (max 10 submissions/day, 20 total; last one counts).
 
 MIT licensed; see `LICENSE`.
+
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/fengkun0409-star/silk-and-sand-crescent-roads/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/fengkun0409-star/silk-and-sand-crescent-roads/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Built for the [make.fun open world game bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
