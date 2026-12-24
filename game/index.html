@@ -1,12 +1,30 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Silk &amp; Sand — The Crescent Roads</title>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丝路信使 Silk &amp; Sand — The Crescent Roads</title>
 <style>
-html,body{margin:0;height:100%;overflow:hidden;background:#1a120b;font-family:Georgia,'Times New Roman',serif}
-#game{display:block;width:100vw;height:100vh}
-#hint{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);color:#ffe9bd;background:rgba(35,20,8,.72);
- padding:7px 16px;border:1px solid rgba(255,210,130,.45);border-radius:20px;font-size:14px;letter-spacing:.4px;pointer-events:none}
-</style></head><body>
-<canvas id="game"></canvas><div id="hint">WASD walk · Shift run · E mount camel / talk · M map · Space ring the dune bell · Click set waypoint</div>
-<script src="src/world.js"></script><script src="src/render.js"></script><script src="src/main.js"></script>
-</body></html>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #2c2118;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
